@@ -1,5 +1,7 @@
 # src/assets
 
+> 🇬🇧 English version: [README.en.md](README.en.md)
+
 Recursos LVGL generados (imagenes convertidas a C-array).
 
 - `logo_aysafi.{c,h}`  -> generado por `tools/img2lvgl.py` a partir de

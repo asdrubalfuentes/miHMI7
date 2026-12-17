@@ -1,5 +1,7 @@
 # Logos de origen
 
+> 🇬🇧 English version: [README.en.md](README.en.md)
+
 Archivos vectoriales originales:
 
 - `LOGO AYSAFI - Horizontal.svg` -> marca del producto (splash, centro)
